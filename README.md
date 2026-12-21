@@ -1,4 +1,4 @@
-# ¡Hola! Soy Ricardo Sánchez Zaragoza 👋
+# ¡Hola! Soy Ricardo Sánchez Zaragoza
 
 **Técnico en Sistemas Microinformáticos y Redes y estudiante de Administración de Sistemas Informáticos en Red (ASIR).**  
 Málaga, España
