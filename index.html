@@ -1,0 +1,284 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#08121f">
+	<meta name="description" content="Portafolio de ASIR de Ricardo Sánchez Zaragoza. Proyectos de Python, sistemas, datos, Docker y desarrollo.">
+	<title>Ricardo Sánchez Zaragoza · Portfolio ASIR</title>
+	<link rel="icon" href="favicon.svg" type="image/svg+xml">
+	<link rel="preconnect" href="https://api.github.com">
+	<link rel="preconnect" href="https://github.com">
+	<link rel="stylesheet" href="styles.css">
+	<script src="app.js" defer></script>
+</head>
+<body>
+	<div class="page-glow page-glow-one" aria-hidden="true"></div>
+	<div class="page-glow page-glow-two" aria-hidden="true"></div>
+
+	<header class="site-header">
+		<a class="brand" href="#inicio" aria-label="Volver al inicio">
+			<span class="brand-mark">R<span>.</span></span>
+			<span class="brand-name">ricardo<span>/</span>portfolio</span>
+		</a>
+		<nav class="main-nav" aria-label="Navegación principal">
+			<a href="#proyectos">Proyectos</a>
+			<a href="#sobre-mi">Sobre mí</a>
+			<a class="nav-github" href="https://github.com/ricardo-rsz" target="_blank" rel="noopener noreferrer">
+				GitHub <span aria-hidden="true">↗</span>
+			</a>
+		</nav>
+		<button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+			<span></span><span></span>
+		</button>
+	</header>
+
+	<main id="inicio">
+		<section class="hero section-wrap">
+			<div class="hero-copy">
+				<p class="eyebrow"><span class="status-dot"></span> PORTAFOLIO · ASIR</p>
+				<h1>Construyendo,<br>configurando y<br><span>resolviendo.</span></h1>
+				<p class="hero-description">
+					Soy <strong>Ricardo Sánchez Zaragoza</strong>. Este es mi espacio para reunir proyectos de desarrollo, sistemas y análisis de datos vinculados a Administración de Sistemas Informáticos en Red.
+				</p>
+				<div class="hero-actions">
+					<a class="button button-primary" href="#proyectos">Ver proyectos <span aria-hidden="true">↓</span></a>
+					<a class="button button-secondary" href="https://github.com/ricardo-rsz" target="_blank" rel="noopener noreferrer">Mi GitHub <span aria-hidden="true">↗</span></a>
+				</div>
+				<div class="hero-footnote"><span class="mini-line"></span> Código, aprendizaje y proyectos en evolución.</div>
+			</div>
+
+			<div class="hero-panel" aria-label="Resumen técnico">
+				<div class="panel-topbar">
+					<div class="window-dots"><i></i><i></i><i></i></div>
+					<span>perfil.sh</span>
+					<span class="panel-live"><span></span> online</span>
+				</div>
+				<div class="terminal-content">
+					<p class="terminal-muted">// perfil de desarrollador</p>
+					<p><span class="terminal-purple">const</span> <span class="terminal-blue">perfil</span> = {</p>
+					<div class="terminal-indent">
+						<p><span class="terminal-key">nombre</span>: <span class="terminal-green">"Ricardo"</span>,</p>
+						<p><span class="terminal-key">formacion</span>: <span class="terminal-green">"ASIR"</span>,</p>
+						<p><span class="terminal-key">enfoque</span>: [</p>
+						<div class="terminal-indent">
+							<p><span class="terminal-green">"Python"</span>,</p>
+							<p><span class="terminal-green">"Sistemas"</span>,</p>
+							<p><span class="terminal-green">"Datos"</span></p>
+						</div>
+						<p>],</p>
+						<p><span class="terminal-key">estado</span>: <span class="terminal-green">"aprendiendo y creando"</span></p>
+					</div>
+					<p>};</p>
+					<div class="terminal-bottom">
+						<span class="terminal-prompt">ricardo@asir</span><span>:</span><span class="terminal-path">~</span><span>$</span><span class="terminal-cursor"></span>
+					</div>
+				</div>
+				<div class="panel-stamp"><span>01</span><span>BUILD · LEARN · REPEAT</span></div>
+			</div>
+			<div class="hero-index" aria-hidden="true">01 — 05</div>
+		</section>
+
+		<section class="ticker" aria-label="Áreas de trabajo">
+			<div class="ticker-track">
+				<span>PYTHON</span><b>✳</b><span>SISTEMAS</span><b>✳</b><span>DOCKER</span><b>✳</b><span>DATOS</span><b>✳</b><span>DESARROLLO</span><b>✳</b><span>PYTHON</span><b>✳</b><span>SISTEMAS</span><b>✳</b><span>DOCKER</span><b>✳</b><span>DATOS</span><b>✳</b><span>DESARROLLO</span><b>✳</b>
+			</div>
+		</section>
+
+		<section class="projects-section section-wrap" id="proyectos">
+			<div class="section-heading">
+				<div>
+					<p class="eyebrow">02 / TRABAJO SELECCIONADO</p>
+					<h2>Proyectos<span class="heading-period">.</span></h2>
+					<p class="section-intro">
+						Una selección de repositorios y prácticas. Abre cualquier tarjeta para consultar el código, los archivos y la evolución del proyecto en GitHub.
+					</p>
+				</div>
+				<a class="text-link" href="https://github.com/ricardo-rsz?tab=repositories" target="_blank" rel="noopener noreferrer">
+					Ver todos los repositorios <span aria-hidden="true">↗</span>
+				</a>
+			</div>
+
+			<div class="project-toolbar">
+				<div class="filters" role="group" aria-label="Filtrar proyectos">
+					<button class="filter-button is-active" type="button" data-filter="Todos" aria-pressed="true">Todos <span id="all-count">05</span></button>
+					<button class="filter-button" type="button" data-filter="Desarrollo" aria-pressed="false">Desarrollo</button>
+					<button class="filter-button" type="button" data-filter="Sistemas" aria-pressed="false">Sistemas</button>
+					<button class="filter-button" type="button" data-filter="Datos" aria-pressed="false">Datos</button>
+				</div>
+				<label class="search-box">
+					<span class="sr-only">Buscar proyectos</span>
+					<span class="search-icon" aria-hidden="true">⌕</span>
+					<input id="project-search" type="search" placeholder="Buscar proyecto..." autocomplete="off">
+				</label>
+			</div>
+
+			<div class="project-grid" id="project-grid" aria-live="polite">
+				<a class="project-card featured-card"
+					href="https://github.com/ricardo-rsz/MalagaCuenta"
+					target="_blank" rel="noopener noreferrer"
+					data-category="Datos" data-name="MalagaCuenta">
+					<div class="card-visual visual-malaga">
+						<span class="visual-kicker">DATA / PYTHON</span>
+						<div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+						<div class="visual-caption">MÁLAGA <span>· OPEN DATA</span></div>
+						<span class="visual-orbit"></span>
+					</div>
+					<div class="card-content">
+						<div class="card-meta">
+							<span class="project-type">Datos y análisis</span>
+							<span class="featured-label">DESTACADO</span>
+						</div>
+						<h3>MalagaCuenta</h3>
+						<p>Aplicación de escritorio para consultar, analizar y visualizar datos públicos del Ayuntamiento de Málaga a través de CKAN.</p>
+						<div class="tag-list"><span>Python</span><span>Pandas</span><span>CKAN</span></div>
+						<div class="card-bottom"><span>Ver repositorio</span><span class="card-arrow">↗</span></div>
+					</div>
+				</a>
+
+				<a class="project-card"
+					href="https://github.com/ricardo-rsz/Proyecto_AEGIS"
+					target="_blank" rel="noopener noreferrer"
+					data-category="Sistemas" data-name="Proyecto AEGIS">
+					<div class="card-visual visual-aegis">
+						<span class="visual-kicker">PROJECT / DESIGN</span>
+						<div class="aegis-room">
+							<span class="room-label">AEGIS</span>
+							<i class="room-wall"></i><i class="room-bed"></i>
+							<i class="room-window"></i><i class="room-sensor"></i>
+						</div>
+						<div class="visual-caption">HABITACIÓN <span>INTELIGENTE</span></div>
+					</div>
+					<div class="card-content">
+						<div class="card-meta">
+							<span class="project-type">Proyecto técnico</span>
+							<span class="repo-language">DOCUMENTACIÓN</span>
+						</div>
+						<h3>Proyecto AEGIS</h3>
+						<p>Documentación de una propuesta de habitación inteligente: componentes, plano del dormitorio y software utilizado.</p>
+						<div class="tag-list"><span>Diseño</span><span>Domótica</span><span>Documentación</span></div>
+						<div class="card-bottom"><span>Ver repositorio</span><span class="card-arrow">↗</span></div>
+					</div>
+				</a>
+
+				<a class="project-card"
+					href="https://github.com/ricardo-rsz/BlaBlaTuring2627"
+					target="_blank" rel="noopener noreferrer"
+					data-category="Desarrollo" data-name="BlaBlaTuring2627">
+					<div class="card-visual visual-parking">
+						<span class="visual-kicker">WEB APP / TEAM</span>
+						<div class="parking-scene">
+							<div class="parking-sign">P</div>
+							<div class="parking-slots"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+							<div class="parking-car"></div>
+						</div>
+						<div class="visual-caption">PARKING <span>MANAGEMENT</span></div>
+					</div>
+					<div class="card-content">
+						<div class="card-meta">
+							<span class="project-type">Desarrollo web</span>
+							<span class="repo-language">FORK · EQUIPO</span>
+						</div>
+						<h3>BlaBlaTuring2627</h3>
+						<p>Proyecto académico colaborativo de gestión de aparcamiento, organizado en módulos como reservas, incidencias, vehículos y usuarios.</p>
+						<div class="tag-list"><span>Python</span><span>Django</span><span>Git</span></div>
+						<div class="card-bottom"><span>Ver repositorio</span><span class="card-arrow">↗</span></div>
+					</div>
+				</a>
+
+				<a class="project-card"
+					href="https://github.com/ricardo-rsz/Python-ASIR"
+					target="_blank" rel="noopener noreferrer"
+					data-category="Desarrollo" data-name="Python-ASIR">
+					<div class="card-visual visual-python">
+						<span class="visual-kicker">LEARNING / PYTHON</span>
+						<div class="code-window">
+							<div><i></i><i></i><i></i></div>
+							<p><b>for</b> ejercicio <b>in</b> ASIR:</p>
+							<p class="code-indent">practicar(ejercicio)</p>
+							<p><b>print</b>(<em>"progreso"</em>)</p>
+						</div>
+						<div class="visual-caption">PYTHON <span>NOTEBOOK</span></div>
+					</div>
+					<div class="card-content">
+						<div class="card-meta">
+							<span class="project-type">Aprendizaje y código</span>
+							<span class="repo-language">PYTHON</span>
+						</div>
+						<h3>Python-ASIR</h3>
+						<p>Apuntes, ejercicios y prácticas de Python, con ejemplos de análisis de datos y pequeños proyectos con Pygame.</p>
+						<div class="tag-list"><span>Python</span><span>NumPy</span><span>Pandas</span></div>
+						<div class="card-bottom"><span>Ver repositorio</span><span class="card-arrow">↗</span></div>
+					</div>
+				</a>
+
+				<a class="project-card"
+					href="https://github.com/ricardo-rsz/SpaceInvasorGame"
+					target="_blank" rel="noopener noreferrer"
+					data-category="Desarrollo" data-name="SpaceInvasorGame">
+					<div class="card-visual visual-space">
+						<span class="visual-kicker">GAME DEV / PYTHON</span>
+						<div class="space-scene">
+							<span class="star star-a">✦</span>
+							<span class="star star-b">·</span>
+							<span class="star star-c">✧</span>
+							<div class="invader">▥</div>
+							<div class="player-ship">▲</div>
+							<i class="laser"></i>
+						</div>
+						<div class="visual-caption">SPACE <span>INVADERS</span></div>
+					</div>
+					<div class="card-content">
+						<div class="card-meta">
+							<span class="project-type">Desarrollo de juegos</span>
+							<span class="repo-language">PYTHON</span>
+						</div>
+						<h3>SpaceInvasorGame</h3>
+						<p>Proyecto de videojuego inspirado en Space Invaders, con distintas versiones del juego organizadas en el repositorio.</p>
+						<div class="tag-list"><span>Python</span><span>Game development</span></div>
+						<div class="card-bottom"><span>Ver repositorio</span><span class="card-arrow">↗</span></div>
+					</div>
+				</a>
+			</div>
+
+			<p class="empty-state" id="empty-state" hidden>No hay proyectos que coincidan con esa búsqueda.</p>
+			<div class="repo-status" id="repo-status">
+				<span class="status-dot"></span>
+				Proyectos vinculados a GitHub · <span id="repo-count">5 repositorios</span>
+			</div>
+		</section>
+
+		<section class="about-section" id="sobre-mi">
+			<div class="section-wrap about-inner">
+				<div class="about-heading">
+					<p class="eyebrow">03 / SOBRE ESTE PORTAFOLIO</p>
+					<h2>Aprender haciendo<span class="heading-period">.</span></h2>
+				</div>
+				<div class="about-copy">
+					<p>Este portafolio reúne trabajos y prácticas que forman parte de mi recorrido por el mundo de la informática. Cada repositorio permite ver el código, la estructura y los detalles de cada proyecto.</p>
+					<div class="about-skills">
+						<div><span class="skill-number">01</span><span>Desarrollo con Python</span></div>
+						<div><span class="skill-number">02</span><span>Datos y automatización</span></div>
+						<div><span class="skill-number">03</span><span>Sistemas y contenedores</span></div>
+						<div><span class="skill-number">04</span><span>Trabajo con Git y GitHub</span></div>
+					</div>
+					<a class="text-link about-link" href="https://github.com/ricardo-rsz" target="_blank" rel="noopener noreferrer">
+						Explorar mi perfil de GitHub <span aria-hidden="true">↗</span>
+					</a>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer section-wrap">
+		<a class="brand footer-brand" href="#inicio">
+			<span class="brand-mark">R<span>.</span></span>
+			<span class="brand-name">ricardo<span>/</span>portfolio</span>
+		</a>
+		<p>Hecho para mostrar proyectos, no solo palabras.</p>
+		<a href="https://github.com/ricardo-rsz" target="_blank" rel="noopener noreferrer">github.com/ricardo-rsz ↗</a>
+		<span class="copyright">© <span id="year">2026</span> Ricardo Sánchez Zaragoza</span>
+	</footer>
+</body>
+</html>
