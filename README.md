@@ -1,45 +1,46 @@
-# Portfolio ASIR
+# ¡Hola! Soy Ricardo Sánchez Zaragoza 👋
 
-Portfolio personal de Ricardo Sánchez Zaragoza, creado para presentar proyectos y aprendizajes relacionados con **Administración de Sistemas Informáticos en Red (ASIR)**.
+**Técnico en Sistemas Microinformáticos y Redes y estudiante de Administración de Sistemas Informáticos en Red (ASIR).**  
+Málaga, España
 
-## Contenido
+Me interesa la administración de sistemas, las redes y la automatización. Disfruto aprendiendo, resolviendo problemas técnicos y colaborando en equipo.
 
-El sitio reúne proyectos de desarrollo, sistemas y análisis de datos. Incluye tarjetas con información y enlaces a los repositorios de GitHub, además de una sección de presentación y enlaces al perfil personal.
+## Sobre mí
 
-## Tecnologías
+Actualmente estudio ASIR en el CPIFP Alan Turing y tengo formación en SMR. He trabajado en entornos de sistemas y telecomunicaciones, con tareas de automatización, gestión de contenedores y soporte técnico.
 
-- HTML5
-- CSS3
-- JavaScript
-- GitHub REST API para consultar repositorios públicos
+## Tecnologías y competencias
 
-No necesita dependencias ni un proceso de compilación.
+- **Sistemas:** Linux y Windows Server
+- **Redes:** TCP/IP y telecomunicaciones
+- **Automatización y programación:** Python
+- **Contenedores y despliegue:** Docker y Kubernetes
+- **Otros:** virtualización, resolución de incidencias y seguridad informática básica
 
-## Cómo ejecutarlo
+## Experiencia
 
-Puedes abrir `index.html` directamente en el navegador. Para servirlo localmente, abre una terminal en la carpeta del proyecto y ejecuta:
+- **Técnico de sistemas — Málaga, España:** automatización con Python, gestión de contenedores Docker y despliegue de aplicaciones en Kubernetes.
+- **Técnico de telecomunicaciones — Campobasso, Italia:** instalación, mantenimiento de equipos y resolución de incidencias.
 
-```bash
-python -m http.server 8000
-```
+## Formación
 
-Después, visita [http://localhost:8000](http://localhost:8000).
+- **ASIR**, CPIFP Alan Turing — septiembre de 2025–actualidad
+- **SMR**, Cánovas del Castillo — septiembre de 2023–junio de 2025
 
-La lista de repositorios se actualiza desde GitHub cuando hay conexión. Si la API no está disponible, el portfolio muestra los proyectos guardados localmente en `app.js`.
+## Proyectos
 
-## Estructura
+He realizado proyectos y prácticas de análisis de datos públicos, domótica, desarrollo web colaborativo, programación con Python y despliegue con Docker. También he explorado el desarrollo de videojuegos.
 
-```text
-Portfolio/
-├── index.html   # Contenido y estructura de la página
-├── styles.css   # Estilos y diseño adaptable
-├── app.js       # Interactividad y carga de proyectos
-├── favicon.svg  # Icono del sitio
-└── README.md    # Documentación del proyecto
-```
+## Idiomas
 
-## Personalización
+Español (nativo), italiano e inglés.
 
-- Actualiza el usuario de GitHub en `GITHUB_USER`, al inicio de `app.js`.
-- Edita `projectDetails` en `app.js` para cambiar los proyectos destacados, sus categorías, descripciones y etiquetas.
-- Modifica `index.html` y `styles.css` para adaptar el contenido y la apariencia.
+## Contacto
+
+- **Email:** [ricardosanchezzaragoza7@gmail.com](mailto:ricardosanchezzaragoza7@gmail.com)
+- **LinkedIn:** [Ricardo Sánchez Zaragoza](https://linkedin.com/in/ricardo-sánchez-zaragoza-358464391)
+- **GitHub:** [@ricardo-rsz](https://github.com/ricardo-rsz)
+
+---
+
+Gracias por visitar mi portfolio. Estoy abierto a aprender, afrontar nuevos retos y colaborar en proyectos relacionados con sistemas, redes y automatización.
